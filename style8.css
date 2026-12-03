@@ -1,0 +1,32 @@
+/* Simple page styles for this practical */
+body {
+  margin: 0;
+  color: #263b37;
+  background: #f5f3ed;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+h1, h2 {
+  line-height: 1.25;
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.hero {
+  padding: 40px 24px;
+  background: #e8efe8;
+  border-bottom: 1px solid #d6dfd8;
+}
+a {
+  color: #14665c;
+}
+@media (max-width: 650px) {
+  main {
+    padding: 16px;
+  }
+  .hero {
+    padding: 28px 18px;
+  }
+}
