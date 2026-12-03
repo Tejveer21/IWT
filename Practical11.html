@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This page demonstrates an inline declaration, an internal style rule and an external stylesheet. Open the paired CSS file to see the external rules.">
+  <title>11. Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.</title>
+    <style>
+    /* Internal CSS example */
+    h1 { color: #214e46; font-size: 2.2rem; }
+    .internal-note { color: #66432d; background: #fff4e7; padding: 1rem; }
+  </style>
+  <link rel="stylesheet" href="style11.css">
+</head>
+<body>
+  <header class="hero">
+    <h1 style="letter-spacing: 2px;">Three Ways to Use CSS</h1>
+    <p class="internal-note">This paragraph is styled with internal CSS.</p>
+  </header>
+  <main>
+    <section class="card">
+      <p class="external-note">This paragraph is styled from exp11.css.</p>
+      <p style="color: #8a4b35;">This sentence uses inline CSS.</p>
+      <p class="smallprint">CSS can change colour, spacing and typography.</p>
+    </section>
+  </main>
+</body>
+</html>
