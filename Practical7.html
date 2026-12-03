@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML5 validation attributes provide helpful checks before a form is submitted.">
+  <title>07. Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.</title>
+    <link rel="stylesheet" href="style7.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Validated Registration</h1>
+    <p>Complete each required field using the rules shown.</p>
+  </header>
+  <main>
+    <form class="card form" action="#" method="get">
+      <label>Full name
+        <input type="text" name="name" required minlength="3" maxlength="40" pattern="[A-Za-z ]+">
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Roll number
+        <input type="text" name="roll" pattern="[0-9]{10}" required>
+      </label>
+      <label>Semester
+        <input type="number" name="semester" min="1" max="8" required>
+      </label>
+      <label>Password
+        <input type="password" name="password" minlength="8" maxlength="24" required>
+      </label>
+      <button type="submit">Check details</button>
+    </form>
+  </main>
+</body>
+</html>
