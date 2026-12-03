@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A registration form demonstrating the required HTML5 form controls and labels.">
+  <title>06. A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Student Registration</h1>
+    <p>Fill in the form to register your details.</p>
+  </header>
+  <main>
+    <form class="card form" action="#" method="get">
+      <label>Full name
+        <input type="text" name="name" placeholder="Enter your name">
+      </label>
+      <label>Password
+        <input type="password" name="password">
+      </label>
+      <fieldset>
+        <legend>Study mode</legend>
+        <label><input type="radio" name="mode" value="day"> Day</label>
+        <label><input type="radio" name="mode" value="evening"> Evening</label>
+      </fieldset>
+      <fieldset>
+        <legend>Interests</legend>
+        <label><input type="checkbox" name="interest" value="design"> Web design</label>
+        <label><input type="checkbox" name="interest" value="coding"> Coding</label>
+      </fieldset>
+      <label>Programme
+        <select name="programme">
+          <option>B.E. CSE</option>
+          <option>B.E. IT</option>
+        </select>
+      </label>
+      <label>About you
+        <textarea name="about" rows="4"></textarea>
+      </label>
+      <button type="submit">Submit</button>
+      <button type="reset" class="light">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
