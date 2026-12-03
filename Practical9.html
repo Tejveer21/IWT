@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The portal uses familiar labels, grouped sections, clear actions and consistent spacing to make common tasks easy to find.">
+  <title>09. Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.</title>
+    <link rel="stylesheet" href="style9.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Student Portal</h1>
+    <p>Quick links to courses, support and feedback.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#courses">Courses</a>
+    <a href="#support">Support</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+  <main>
+    <section id="courses" class="card">
+      <h2>My courses</h2>
+      <p>Open course information and learning resources.</p>
+      <a class="button" href="https://nptel.ac.in/">Browse NPTEL</a>
+    </section>
+    <section id="support" class="card">
+      <h2>Find support</h2>
+      <form class="form">
+        <label>Topic
+          <input type="text" name="topic" placeholder="Enter a topic">
+        </label>
+        <button type="button">Search</button>
+      </form>
+      <p role="status">Choose a topic to see the right support contact.</p>
+    </section>
+    <section id="feedback" class="card">
+      <h2>Feedback</h2>
+      <label>Your message
+        <textarea rows="3"></textarea>
+      </label>
+      <button type="button">Save feedback</button>
+    </section>
+  </main>
+</body>
+</html>
