@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The page uses a skip link, semantic landmarks, descriptive image text, visible labels and keyboard-friendly links.">
+  <title>10. Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.</title>
+    <link rel="stylesheet" href="style10.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="hero">
+    <h1>Accessible Student Services</h1>
+    <p>Clear headings and labels make a page easier to use.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#main">Overview</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main id="main">
+    <section class="card">
+      <h2>Campus support</h2>
+      <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Students working together around a table">
+      <p>Find the support option that matches your question.</p>
+    </section>
+    <form id="contact" class="card form">
+      <h2>Contact the help desk</h2>
+      <label for="email">College email</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+      <label for="message">How can we help?</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit">Send request</button>
+    </form>
+  </main>
+</body>
+</html>
