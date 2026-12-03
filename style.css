@@ -14,6 +14,11 @@ main {
   margin: 0 auto;
   padding: 24px;
 }
+.hero {
+  padding: 40px 24px;
+  background: #e8efe8;
+  border-bottom: 1px solid #d6dfd8;
+}
 a {
   color: #14665c;
 }
@@ -21,4 +26,32 @@ a {
   main {
     padding: 16px;
   }
+  .hero {
+    padding: 28px 18px;
+  }
+}
+header.hero {
+  background: #e8efe8;
+}
+header nav {
+  margin-top: 18px;
+}
+header nav a {
+  margin: 0 6px;
+}
+section, aside {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid #d6dfd8;
+  border-radius: 10px;
+  background: white;
+}
+article {
+  padding: 12px;
+  border-left: 4px solid #d29b54;
+}
+footer {
+  padding: 18px;
+  text-align: center;
+  color: #52645e;
 }
