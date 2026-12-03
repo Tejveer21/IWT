@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An information page that groups topics into lists and presents a compact course schedule in a table.">
+  <title>04. Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Introduction to Web Technologies</h1>
+    <p>Course code: 26CSE0106</p>
+  </header>
+  <nav>
+    <a href="#topics">Topics</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#resources">Resources</a>
+  </nav>
+  <main>
+    <section id="topics" class="card">
+      <h2>Topics</h2>
+      <ol>
+        <li>HTML5
+          <ul>
+            <li>Page structure</li>
+            <li>Forms and media</li>
+          </ul>
+        </li>
+        <li>CSS3
+          <ul>
+            <li>Selectors and colours</li>
+            <li>Flexbox and responsive design</li>
+          </ul>
+        </li>
+        <li>Bootstrap and browser tools</li>
+      </ol>
+    </section>
+    <section id="schedule" class="card">
+      <h2>Study plan</h2>
+      <table>
+        <tr><th>Week</th><th>Topic</th></tr>
+        <tr><td>1</td><td>HTML5</td></tr>
+        <tr><td>2</td><td>CSS3</td></tr>
+        <tr><td>3</td><td>Responsive pages</td></tr>
+      </table>
+    </section>
+    <p id="resources"><a href="https://developer.mozilla.org/en-US/docs/Learn">MDN Web Docs</a></p>
+  </main>
+</body>
+</html>
