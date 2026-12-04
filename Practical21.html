@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practical checklist for comparing screen sizes, checking resource loading and making sensible image and media choices.">
+  <title>21. A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.</title>
+    <link rel="stylesheet" href="style21.css">
+</head>
+<body>
+  <header class="hero event">
+    <h1>Campus Event Gallery</h1>
+    <p>Test the layout and image loading at different screen sizes.</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Event Photos</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=80" alt="Students at a live music event" width="700" height="450" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=80" alt="Students working together" width="700" height="450" loading="lazy">
+      </div>
+    </section>
+    <section class="card">
+      <h2>What to check</h2>
+      <ul><li>Try phone, tablet and desktop widths.</li><li>Check image size and loading.</li><li>Test links and keyboard focus.</li></ul>
+    </section>
+  </main>
+</body>
+</html>
