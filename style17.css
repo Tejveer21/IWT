@@ -1,0 +1,73 @@
+/* Simple page styles for this practical */
+body {
+  margin: 0;
+  color: #263b37;
+  background: #f5f3ed;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+h1, h2 {
+  line-height: 1.25;
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.hero {
+  padding: 40px 24px;
+  background: #e8efe8;
+  border-bottom: 1px solid #d6dfd8;
+}
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.columns > * {
+  flex: 1 1 280px;
+}
+a {
+  color: #14665c;
+}
+button, .button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 20px;
+  background: #236b5d;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+}
+@media (max-width: 650px) {
+  main {
+    padding: 16px;
+  }
+  .hero {
+    padding: 28px 18px;
+  }
+}
+/* Small motion gives feedback to a user */
+.motion-card {
+  position: relative;
+  transition: transform .25s, box-shadow .25s;
+}
+.motion-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px #263b3722;
+}
+.orbit {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #d29b54;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(1.5);
+    opacity: .55;
+  }
+}
