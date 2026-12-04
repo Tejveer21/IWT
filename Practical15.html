@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The page uses relative units, a viewport meta tag and media queries so its columns adjust for smaller screens.">
+  <title>15. A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.</title>
+    <link rel="stylesheet" href="style15.css">
+</head>
+<body>
+  <header class="hero news-hero">
+    <p>CAMPUS BULLETIN</p>
+    <h1>News from Campus</h1>
+    <p>Updates, ideas and student opportunities.</p>
+  </header>
+  <nav>
+    <a href="#latest">Latest</a>
+    <a href="#features">Features</a>
+    <a href="#notices">Notices</a>
+  </nav>
+  <main class="news-grid">
+    <article id="latest" class="card">
+      <h2>Student clubs welcome new members</h2>
+      <p>Meet the teams and find a project at the campus club fair.</p>
+      <a href="https://www.thehindu.com/education/">Education news from The Hindu</a>
+    </article>
+    <article id="features" class="card">
+      <h2>Designing for everyone</h2>
+      <p>Clear layouts make information easier to use.</p>
+    </article>
+    <aside id="notices" class="card">
+      <h2>Notice board</h2>
+      <ul><li>Library orientation</li><li>Project showcase</li><li>Sports trials</li></ul>
+    </aside>
+  </main>
+</body>
+</html>
