@@ -1,0 +1,53 @@
+/* Simple page styles for this practical */
+body {
+  margin: 0;
+  color: #263b37;
+  background: #f5f3ed;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+h1 {
+  line-height: 1.25;
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.hero {
+  padding: 40px 24px;
+  background: #e8efe8;
+  border-bottom: 1px solid #d6dfd8;
+}
+a {
+  color: #14665c;
+}
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 20px;
+  background: #236b5d;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+}
+@media (max-width: 650px) {
+  main {
+    padding: 16px;
+  }
+  .hero {
+    padding: 28px 18px;
+  }
+}
+ol {
+  padding-left: 24px;
+}
+li {
+  margin: 10px 0;
+}
+code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #e8efe8;
+}
