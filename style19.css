@@ -1,0 +1,15 @@
+/* Simple page styles for this practical */
+body {
+  font-family: Arial, sans-serif;
+  color: #263b37;
+}
+h1, h2 {
+  color: #174f49;
+}
+/* Bootstrap supplies the cards, grid and form controls */
+body {
+  color: #263b37;
+}
+.navbar-brand {
+  font-weight: bold;
+}
