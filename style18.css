@@ -1,0 +1,15 @@
+/* Simple page styles for this practical */
+body {
+  font-family: Arial, sans-serif;
+  color: #263b37;
+}
+h1, h2 {
+  color: #174f49;
+}
+/* Bootstrap supplies the grid; this file adds a few page colours */
+body {
+  color: #263b37;
+}
+header {
+  background: #e8efe8;
+}
